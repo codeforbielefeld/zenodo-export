@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "Bodenfeuchtedaten Bielefeld - Sensorexport",
+    "upload_type": "dataset",
+    "version": "",
+    "publication_date": "",
+    "creators": [
+      {
+        "name": "Code for Bielefeld e.V.",
+        "affiliation": "Code for Bielefeld",
+        "type": "Organizational"
+      }
+    ],
+    "description": "<p>Daten von Bodenfeuchte-Sensoren aus der Region des Teutoburger Waldes in Ostwestfalen-Lippe (Deutschland), die im Rahmen eines ehrenamtlichen Citizen Science Projektes von Code for Bielefeld e.V. gesammelt werden. &nbsp;Visualisierung auf <a href=\"https://bodenfeuchte.org\" target=\"_blank\" rel=\"noopener\">bodenfeuchte.org</a></p>\n<h1><strong>Spaltenbeschreibung</strong></h1>\n<h2>Ger&auml;te-ID (device)</h2>\n<p>Diese Spalte enth&auml;lt eine eindeutige Kennung f&uuml;r jedes Ger&auml;t. Die Ger&auml;te-ID ist ein alphanumerischer Code, der verwendet wird, um die Daten eines bestimmten Sensors eindeutig zu bestimmen</p>\n<h2>Ger&auml;temarke (device_brand)</h2>\n<p>Marke des Bodenfeuchtesensors (z.B. dragino)</p>\n<h2>Ger&auml;temodell (device_model)</h2>\n<p>Modell des Bodenfeuchtesensors (z.B. lse01)</p>\n<h2>Breitengrad (latitude)</h2>\n<p>Der Breitengrad des Standorts, an dem das Ger&auml;t installiert ist.</p>\n<h2>L&auml;ngengrad (longitude)</h2>\n<p>Der L&auml;ngengrad des Standorts, an dem das Ger&auml;t installiert ist.</p>\n<h2>Bodenfeuchtigkeit (soil_moisture)</h2>\n<p>Diese Spalte enth&auml;lt den aktuellen Wert der Bodenfeuchtigkeit, gemessen in Prozent. Sie gibt an, wie viel Wasser im Boden enthalten ist, wobei h&ouml;here Werte auf eine h&ouml;here Bodenfeuchtigkeit hinweisen.</p>\n<h2>Bodenleitf&auml;higkeit (soil_conductivity)</h2>\n<p>Dieser Wert gibt die elektrische Leitf&auml;higkeit des Bodens in Mikrosiemens pro Zentimeter (&micro;S/cm) an, was ein Indikator f&uuml;r die Menge an gel&ouml;sten Salzen oder N&auml;hrstoffen im Boden ist.</p>\n<h2>Bodentemperatur (soil_temperature)</h2>\n<p>Die aktuelle Temperatur des Bodens in Grad Celsius gemessen.</p>\n<h2>Batteriestatus (battery)</h2>\n<p>Diese Spalte gibt die aktuelle Spannung der Batterie des Ger&auml;ts in Volt an. Eine ausreichende Batteriespannung ist notwendig, um sicherzustellen, dass das Ger&auml;t weiterhin ordnungsgem&auml;&szlig; funktioniert.&nbsp;</p>\n<h2>Letztes Update (last_update)</h2>\n<p>Das Datum und die Uhrzeit des letzten Datenupdates f&uuml;r den jeweiligen Sensor. Der Zeitstempel folgt dem ISO 8601-Format und enth&auml;lt Informationen &uuml;ber das Datum, die Uhrzeit und die Zeitzone.</p>",
+    "access_right": "open",
+    "license": "CC-BY-4.0",
+    "keywords": [
+      "Open Data",
+      "Bielefeld",
+      "Soil Moisture",
+      "Environmental Data"
+    ],
+    "communities": [
+      {"identifier": "codeforbielefeld"}
+    ]
+  }
+}
